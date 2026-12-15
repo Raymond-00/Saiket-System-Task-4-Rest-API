@@ -28,13 +28,9 @@ app.post('/users', (req, res) => {
 });
 
 app.get('/users',( req, res) => {
-    const {name, email, age} = req.body;
-
-    if (!name || !email || !age) {
-        return res.status(400).json({error: 'name, email and are required'})
-    }
-
-    const user = {id: nextId++, name, email, age };
-    users.push(user);
-    res.status(201).json(user)
+    res.json(users);
 });
+
+app.listen(PORT, () => {
+    console.log('Server running on http://localhost:${PORT}');
+})
