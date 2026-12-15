@@ -15,6 +15,7 @@ app.get('/', (req, res) => {
 let users = []
 let nextId = 1;
 
+// POST
 app.post('/users', (req, res) => {
     const { name, email, age } = req.body;
 
@@ -27,6 +28,7 @@ app.post('/users', (req, res) => {
     res.status(201).json(user)
 });
 
+// GET
 app.get('/users',( req, res) => {
     res.json(users);
 });
@@ -42,6 +44,7 @@ app.get('/users/:id',(req, res) => {
     res.json(user);
 });
 
+// PUT
 app.put('/users/:id',(req, res) => {
     const id = Number(req.params.id);
     const user = users.find(u => u.id === id);
@@ -58,6 +61,7 @@ app.put('/users/:id',(req, res) => {
     res.json(user);
 });
 
+// DELETE
 app.delete('/users/:id', (req, res) => {
     const id = Number(req.params.id);
     const index = users.findIndex(u => u.id === id);
