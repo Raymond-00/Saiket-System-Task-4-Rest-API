@@ -32,4 +32,4 @@ Every endpoint was tested in Postman. Import `[task-4-collection-file].json` fro
 - No authentication.
 
 ## Author
-[Your name]
+Raymond
