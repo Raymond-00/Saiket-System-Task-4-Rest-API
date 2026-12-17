@@ -1,0 +1,9 @@
+$kind: http-request
+name: http://localhost:3000/users/1
+description: Saiket_System Task 4 Rest API
+url: http://localhost:3000/users/1
+method: GET
+body:
+  type: json
+  content: ""
+order: 2000
